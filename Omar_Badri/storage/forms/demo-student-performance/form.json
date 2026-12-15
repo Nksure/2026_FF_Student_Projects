@@ -1,0 +1,285 @@
+{
+  "id": "demo-student-performance",
+  "title": "Student life and grades (demo)",
+  "description": "Demo built from a real public survey of 649 Portuguese secondary-school students (Portuguese language course). Each student is shown as one anonymous response.",
+  "created_at": "2026-12-15T00:35:06+00:00",
+  "fill_token": "demo-fill",
+  "results_token": "demo-results",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Sex",
+      "type": "single",
+      "required": false,
+      "options": [
+        "Female",
+        "Male"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q2",
+      "text": "Age",
+      "type": "number",
+      "required": false,
+      "options": [],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q3",
+      "text": "Where do you live?",
+      "type": "single",
+      "required": false,
+      "options": [
+        "Urban area",
+        "Rural area"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q4",
+      "text": "Mother's education",
+      "type": "single",
+      "required": false,
+      "options": [
+        "None",
+        "Primary (up to 4th grade)",
+        "5th to 9th grade",
+        "Secondary",
+        "Higher education"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q5",
+      "text": "Weekly study time",
+      "type": "single",
+      "required": false,
+      "options": [
+        "Under 2 hours",
+        "2 to 5 hours",
+        "5 to 10 hours",
+        "Over 10 hours"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q6",
+      "text": "How many classes have you failed before?",
+      "type": "single",
+      "required": false,
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3 or more"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q7",
+      "text": "Do you get extra educational support from school?",
+      "type": "single",
+      "required": false,
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q8",
+      "text": "Does your family help you with studying?",
+      "type": "single",
+      "required": false,
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q9",
+      "text": "Do you take extra paid classes in this subject?",
+      "type": "single",
+      "required": false,
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q10",
+      "text": "Do you do extra-curricular activities?",
+      "type": "single",
+      "required": false,
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q11",
+      "text": "Do you want to go on to higher education?",
+      "type": "single",
+      "required": false,
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q12",
+      "text": "Do you have internet access at home?",
+      "type": "single",
+      "required": false,
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q13",
+      "text": "Are you in a romantic relationship?",
+      "type": "single",
+      "required": false,
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q14",
+      "text": "Quality of family relationships",
+      "type": "scale",
+      "required": false,
+      "options": [],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "Very bad",
+      "scale_max_label": "Excellent"
+    },
+    {
+      "id": "q15",
+      "text": "Free time after school",
+      "type": "scale",
+      "required": false,
+      "options": [],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "Very low",
+      "scale_max_label": "Very high"
+    },
+    {
+      "id": "q16",
+      "text": "Going out with friends",
+      "type": "scale",
+      "required": false,
+      "options": [],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "Very low",
+      "scale_max_label": "Very high"
+    },
+    {
+      "id": "q17",
+      "text": "Alcohol consumption on school days",
+      "type": "scale",
+      "required": false,
+      "options": [],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "Very low",
+      "scale_max_label": "Very high"
+    },
+    {
+      "id": "q18",
+      "text": "Alcohol consumption at weekends",
+      "type": "scale",
+      "required": false,
+      "options": [],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "Very low",
+      "scale_max_label": "Very high"
+    },
+    {
+      "id": "q19",
+      "text": "Current health status",
+      "type": "scale",
+      "required": false,
+      "options": [],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "Very bad",
+      "scale_max_label": "Very good"
+    },
+    {
+      "id": "q20",
+      "text": "Number of school absences",
+      "type": "number",
+      "required": false,
+      "options": [],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q21",
+      "text": "Final grade in Portuguese (0 to 20)",
+      "type": "number",
+      "required": false,
+      "options": [],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    }
+  ],
+  "source": "UCI Machine Learning Repository, Student Performance dataset (Cortez & Silva, 2008), doi:10.24432/C5TG7T, licence CC BY 4.0"
+}

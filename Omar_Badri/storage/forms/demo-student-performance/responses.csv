@@ -1,0 +1,650 @@
+response_id,submitted_at,q1,q2,q3,q4,q5,q6,q7,q8,q9,q10,q11,q12,q13,q14,q15,q16,q17,q18,q19,q20,q21
+d2f40e13bb20,,Female,18,Urban area,Higher education,2 to 5 hours,0,Yes,No,No,No,Yes,No,No,4,3,4,1,1,3,4,11
+59e7b605b8ff,,Female,17,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,5,3,3,1,1,3,2,11
+554bbcf0a0aa,,Female,15,Urban area,Primary (up to 4th grade),2 to 5 hours,0,Yes,No,No,No,Yes,Yes,No,4,3,2,2,3,3,6,12
+32865de6c98c,,Female,15,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,3,2,2,1,1,5,0,14
+a6f4f2eaab38,,Female,16,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,No,No,4,3,2,1,2,5,0,13
+85370b2a7573,,Male,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,4,2,1,2,5,6,13
+c799ea0cc867,,Male,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,No,Yes,Yes,No,4,4,4,1,1,3,0,13
+23090175744e,,Female,17,Urban area,Higher education,2 to 5 hours,0,Yes,Yes,No,No,Yes,No,No,4,1,4,1,1,1,2,13
+aea529afc8f1,,Male,15,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,2,2,1,1,1,0,17
+e50a97ccacae,,Male,15,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,5,1,1,1,5,0,13
+75f6910dde61,,Female,15,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,3,3,3,1,2,2,2,14
+a12f37e032d2,,Female,15,Urban area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,2,2,1,1,4,0,13
+d5354f4a43d0,,Male,15,Urban area,Higher education,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,3,1,3,5,0,12
+679bd3934f82,,Male,15,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,5,4,3,1,2,3,0,13
+ae8214b4c226,,Male,15,Urban area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,5,2,1,1,3,0,15
+70cb7795c028,,Female,16,Urban area,Higher education,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,4,1,2,2,6,17
+16cf34751483,,Female,16,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,3,2,3,1,2,2,10,14
+5b17ec80f085,,Female,16,Urban area,Secondary,2 to 5 hours,0,Yes,Yes,No,Yes,Yes,No,No,5,3,2,1,1,4,2,14
+b174f7cfe88a,,Male,17,Urban area,Secondary,Under 2 hours,3 or more,No,Yes,Yes,Yes,Yes,Yes,No,5,5,5,2,4,5,2,7
+5d1bb7d21b49,,Male,16,Urban area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,3,1,3,1,3,5,6,12
+e2267fdee217,,Male,15,Urban area,Higher education,2 to 5 hours,0,No,No,No,No,Yes,Yes,No,4,4,1,1,1,1,0,14
+ce8791a487b5,,Male,15,Urban area,Higher education,Under 2 hours,0,No,Yes,Yes,No,Yes,Yes,No,5,4,2,1,1,5,0,12
+abbdb59944c2,,Male,16,Urban area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,4,5,1,1,3,5,0,14
+54072ad4581d,,Male,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,4,4,2,4,5,2,10
+4017b144aa02,,Female,15,Rural area,5th to 9th grade,5 to 10 hours,0,Yes,Yes,No,Yes,Yes,Yes,No,4,3,2,1,1,5,2,10
+d09bd870439e,,Female,16,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,1,2,2,1,3,5,6,12
+b8a56f4766f9,,Male,15,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,4,2,2,1,2,5,8,12
+100cac2ebc61,,Male,15,Urban area,Higher education,Under 2 hours,0,No,No,No,No,Yes,Yes,No,2,2,4,2,4,1,0,11
+b6664c9332d1,,Male,16,Urban area,Secondary,2 to 5 hours,0,Yes,Yes,Yes,Yes,Yes,Yes,No,5,3,3,1,1,5,2,13
+4222a2ff7016,,Male,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,Yes,Yes,Yes,Yes,Yes,4,4,5,5,5,5,4,12
+7ede9cb3b7dd,,Male,15,Urban area,Higher education,2 to 5 hours,0,No,Yes,Yes,No,Yes,Yes,No,5,4,2,3,4,5,0,11
+105db283cc20,,Male,15,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,1,1,1,5,2,15
+5f68b67bd454,,Male,15,Rural area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,5,2,1,1,5,0,15
+a10ac0cf231f,,Male,15,Urban area,Secondary,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,5,3,2,1,1,2,0,12
+cf89da5c1d3c,,Male,16,Urban area,Secondary,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,5,4,3,1,1,5,4,12
+7d8e956aa02c,,Female,15,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,Yes,Yes,No,No,3,5,1,1,1,5,4,11
+2b07c7f150bc,,Male,15,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,4,3,1,1,4,0,14
+ce4cb8dce8a8,,Male,16,Rural area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,2,4,3,1,1,5,4,13
+8ee46b279541,,Female,15,Rural area,Secondary,5 to 10 hours,0,Yes,Yes,No,Yes,Yes,Yes,No,4,3,2,1,1,5,2,12
+fce01c1e4fe8,,Female,15,Rural area,5th to 9th grade,Under 2 hours,0,Yes,Yes,No,Yes,Yes,No,No,4,3,1,1,1,2,8,12
+d7af2902fda8,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,3,3,3,1,2,3,16,10
+1ee3b3fc5850,,Male,15,Urban area,Higher education,Under 2 hours,0,No,Yes,No,No,Yes,Yes,Yes,5,4,3,2,4,5,8,11
+b12718320a16,,Male,15,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,3,1,1,5,0,15
+6a36b2b3446c,,Male,15,Urban area,5th to 9th grade,Under 2 hours,0,Yes,Yes,No,No,Yes,Yes,No,5,4,1,1,1,1,0,10
+2222955485d4,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,1,Yes,No,No,Yes,Yes,Yes,No,4,3,3,2,2,5,14,11
+b6eb05410f58,,Female,15,Urban area,Higher education,2 to 5 hours,0,Yes,Yes,Yes,Yes,Yes,Yes,Yes,5,2,2,1,1,5,4,11
+a9fff1407279,,Female,16,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,2,3,5,1,4,3,6,13
+c1c41b4656e8,,Male,16,Urban area,Higher education,Over 10 hours,0,No,No,No,Yes,Yes,Yes,No,4,2,2,1,1,2,2,17
+ffad1e722709,,Male,15,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,No,No,4,3,3,2,2,5,4,13
+46e11921eb30,,Female,15,Urban area,Higher education,2 to 5 hours,0,Yes,Yes,No,Yes,Yes,Yes,No,4,4,4,1,1,3,2,12
+0bb6e37b9e46,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,3,2,3,4,0,13
+99c23d870844,,Female,15,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,3,1,1,5,0,16
+523d4271ea02,,Male,15,Urban area,Higher education,Under 2 hours,0,No,No,No,No,Yes,No,No,5,5,5,3,4,5,4,9
+a61b4e2e2e17,,Female,15,Urban area,Higher education,Under 2 hours,0,Yes,Yes,No,No,Yes,Yes,No,3,3,4,2,3,5,0,12
+a76a045f58e8,,Female,15,Urban area,Secondary,Under 2 hours,0,No,No,No,No,Yes,Yes,No,5,3,4,4,4,1,0,13
+8c04cb9e2cd9,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,5,3,4,1,1,2,2,12
+30fc4c05f637,,Female,15,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,2,1,1,1,0,15
+da1feae7cc84,,Male,15,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,No,No,3,2,2,1,1,5,8,16
+4cd9cf3fa9a7,,Male,15,Urban area,Primary (up to 4th grade),2 to 5 hours,0,Yes,Yes,No,Yes,Yes,Yes,No,4,3,2,1,1,5,0,14
+41194e13305d,,Female,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,Yes,No,Yes,Yes,No,4,2,3,1,1,5,2,16
+d5a048099052,,Female,16,Rural area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,No,No,2,4,4,2,3,4,0,16
+512291792ed7,,Female,16,Urban area,Primary (up to 4th grade),Under 2 hours,0,Yes,Yes,No,Yes,Yes,Yes,Yes,5,5,5,5,5,5,0,16
+38613a1332a4,,Female,16,Urban area,Primary (up to 4th grade),2 to 5 hours,0,Yes,No,No,Yes,Yes,Yes,No,4,4,3,1,1,1,0,10
+52f84c5198c8,,Female,16,Urban area,Higher education,5 to 10 hours,0,Yes,Yes,No,Yes,Yes,Yes,No,3,4,4,2,4,4,0,13
+14850dcbaad2,,Female,15,Urban area,Higher education,2 to 5 hours,0,Yes,No,No,Yes,Yes,Yes,Yes,4,4,4,2,4,2,0,12
+87d66a60c31d,,Female,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,4,3,1,2,1,2,16
+35361d519a03,,Male,15,Urban area,Higher education,Over 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,1,3,3,5,5,3,0,12
+912702670cb7,,Female,16,Urban area,Secondary,Over 10 hours,0,Yes,Yes,No,No,Yes,Yes,No,4,3,3,1,2,5,0,10
+7b381e8bdf5d,,Female,15,Rural area,5th to 9th grade,2 to 5 hours,0,Yes,Yes,No,No,Yes,Yes,No,4,1,3,1,3,4,0,11
+02aef9c0bbee,,Female,15,Rural area,Secondary,Over 10 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,2,2,3,3,6,15
+dddc6b49d727,,Male,16,Urban area,Secondary,Over 10 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,2,1,1,5,2,11
+5d64e41f1147,,Male,15,Urban area,Higher education,Over 10 hours,0,No,No,No,No,Yes,Yes,No,3,3,3,1,1,3,0,10
+20d8dcb07e6d,,Female,15,Rural area,Primary (up to 4th grade),2 to 5 hours,0,Yes,Yes,No,No,Yes,Yes,Yes,3,3,4,2,4,5,2,11
+f4cd45eeb638,,Male,16,Urban area,Secondary,Under 2 hours,0,No,No,No,Yes,Yes,No,No,5,3,2,2,2,5,0,14
+70efae28db72,,Female,16,Urban area,Secondary,2 to 5 hours,0,Yes,Yes,No,Yes,Yes,Yes,No,4,3,3,2,4,5,4,11
+e1d85b74e05f,,Male,15,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,3,2,3,5,0,11
+ef59bb4f53ed,,Male,15,Urban area,Higher education,Over 10 hours,0,No,No,No,Yes,Yes,Yes,No,3,4,3,1,1,1,0,11
+310fa904af2c,,Female,16,Urban area,5th to 9th grade,Over 10 hours,0,No,No,No,No,Yes,Yes,Yes,5,2,3,1,3,3,1,13
+a0b37201acb9,,Male,17,Urban area,5th to 9th grade,Under 2 hours,3 or more,Yes,Yes,No,Yes,No,Yes,No,4,5,1,1,1,3,0,10
+d84fa1079d9e,,Female,16,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,2,4,3,1,2,3,14,11
+3ad5860fd820,,Male,15,Urban area,5th to 9th grade,Under 2 hours,0,Yes,Yes,No,Yes,Yes,Yes,Yes,3,2,2,1,3,3,0,12
+3f9c2750a49c,,Male,15,Urban area,5th to 9th grade,5 to 10 hours,0,Yes,No,No,No,Yes,Yes,No,5,3,2,1,2,5,2,9
+428984fcd8de,,Female,15,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,4,1,1,5,4,11
+48ae17faa7d2,,Male,15,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,Yes,Yes,Yes,Yes,No,5,3,3,1,3,4,2,13
+3b7c503fb6bb,,Female,15,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,2,2,3,4,2,12
+b5af2bea7b9d,,Female,15,Urban area,Higher education,2 to 5 hours,0,No,No,No,No,Yes,Yes,Yes,4,4,4,2,3,5,4,12
+5c8848351c59,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,No,No,4,3,4,1,2,2,6,11
+7e65c940acb5,,Female,15,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,3,1,3,1,4,15
+e19051a96d9f,,Male,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,4,4,2,1,1,3,6,11
+9ceeb69a7432,,Male,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,No,No,4,1,3,3,5,5,6,10
+1c3905581f20,,Female,16,Urban area,Secondary,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,3,3,1,3,4,2,11
+d4ac02da7811,,Female,15,Urban area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,4,5,5,1,3,1,6,13
+1ad5a2a029af,,Female,16,Urban area,Secondary,2 to 5 hours,0,Yes,Yes,No,No,Yes,No,No,3,3,3,2,3,2,0,12
+2c2774d75137,,Female,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,3,1,1,1,2,14
+c332f6816e68,,Male,15,Urban area,5th to 9th grade,Over 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,4,1,1,4,2,12
+699e4a368a7f,,Female,15,Rural area,Primary (up to 4th grade),Over 10 hours,0,Yes,Yes,Yes,Yes,Yes,Yes,No,3,1,2,1,1,1,4,13
+fd43507f7730,,Male,16,Rural area,Higher education,Under 2 hours,0,Yes,Yes,Yes,Yes,Yes,Yes,No,3,3,3,1,1,4,6,11
+20b94af2b309,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,No,Yes,4,3,5,1,1,5,0,12
+996ae1a57014,,Female,16,Urban area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,5,3,4,1,2,1,4,13
+1c84618302ca,,Female,16,Urban area,Higher education,5 to 10 hours,0,Yes,Yes,No,No,Yes,Yes,No,5,3,5,1,1,3,2,13
+84c0b2441d2a,,Male,16,Urban area,Higher education,Under 2 hours,0,Yes,Yes,No,Yes,Yes,Yes,No,4,5,5,5,5,4,12,8
+9a54c6e70f00,,Male,16,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,4,3,1,1,4,0,16
+343e4b669056,,Male,15,Urban area,Higher education,Under 2 hours,0,No,Yes,Yes,Yes,Yes,Yes,No,5,3,3,1,1,5,2,12
+11d1f4f97231,,Female,15,Urban area,Secondary,2 to 5 hours,0,Yes,Yes,No,No,Yes,Yes,No,4,3,5,1,1,2,16,10
+75fa52a98da7,,Male,15,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,4,4,1,1,1,0,16
+e03b69381e1f,,Female,15,Urban area,Secondary,Over 10 hours,0,Yes,No,No,No,Yes,No,No,4,3,3,1,1,4,10,10
+c605ce692c98,,Female,15,Urban area,5th to 9th grade,Over 10 hours,0,Yes,Yes,No,No,Yes,Yes,No,5,1,2,1,1,3,4,10
+69605264792d,,Male,16,Urban area,Secondary,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,3,1,1,5,4,14
+219a4bce78b0,,Male,15,Rural area,Higher education,Over 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,1,3,5,3,5,1,8,11
+9e9c7c8c98eb,,Female,16,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,5,4,5,1,1,4,2,14
+b879d0d02578,,Male,15,Urban area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,5,5,3,1,1,4,4,14
+6072b69a2431,,Female,16,Rural area,Secondary,5 to 10 hours,0,Yes,Yes,No,Yes,Yes,Yes,No,4,1,2,1,1,2,4,11
+5274c8b53ed9,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,1,Yes,No,No,Yes,Yes,Yes,No,3,1,2,1,1,5,12,10
+f5962c50ba54,,Male,15,Urban area,Higher education,Under 2 hours,0,No,No,No,No,Yes,Yes,No,3,5,2,1,1,3,10,18
+2ae3f7e17029,,Male,15,Rural area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,5,4,2,1,1,5,4,10
+33d0de00b4b0,,Male,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,4,4,1,2,5,6,14
+ff671eb09706,,Male,15,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,No,No,4,4,3,1,1,2,4,16
+4d2e24b569f1,,Male,16,Urban area,Secondary,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,5,4,2,1,1,5,6,15
+c641f31e7ff7,,Male,17,Rural area,Primary (up to 4th grade),2 to 5 hours,1,No,Yes,No,Yes,Yes,Yes,No,5,2,4,1,4,5,14,11
+bd5a2a55dd66,,Male,15,Urban area,Secondary,Under 2 hours,0,No,No,No,No,Yes,Yes,No,3,4,3,1,2,4,2,14
+de2b12958c77,,Female,15,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,No,Yes,Yes,No,3,2,3,1,2,1,0,14
+6b7bb7ff842f,,Male,15,Urban area,5th to 9th grade,Over 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,5,4,1,2,5,6,13
+ee064a778b08,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,2,2,1,2,5,2,13
+90e3e414c5fa,,Male,16,Urban area,Higher education,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,3,4,4,1,4,5,4,13
+fd0cd3265528,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,No,Yes,Yes,Yes,5,4,4,1,1,5,0,11
+09ab2d881824,,Male,15,Urban area,Secondary,Under 2 hours,0,Yes,No,No,No,Yes,Yes,No,5,5,5,3,2,5,2,9
+cfaf2bd13572,,Female,15,Urban area,Secondary,2 to 5 hours,0,Yes,No,No,Yes,Yes,Yes,Yes,5,3,2,1,1,1,0,11
+fa05c98f9cae,,Female,19,Urban area,None,2 to 5 hours,2,No,Yes,No,No,No,No,No,3,4,2,1,1,5,0,11
+3084f81a713b,,Male,16,Rural area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,3,5,5,2,5,4,8,15
+190e980fade2,,Male,16,Urban area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,3,2,3,2,2,1,4,13
+b7d38450fefe,,Female,15,Rural area,Secondary,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,2,2,2,2,5,0,12
+60b10336816d,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,3 or more,No,Yes,No,Yes,No,Yes,Yes,5,4,5,1,3,5,10,8
+9875ba147f3c,,Female,17,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,3,2,2,1,2,5,8,11
+b9cd7e54b078,,Female,15,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,3,1,2,4,6,13
+3d679ae1257d,,Female,17,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,Yes,Yes,Yes,3,4,4,1,3,5,2,12
+72301d11cba9,,Female,16,Urban area,Secondary,Under 2 hours,0,No,No,No,No,Yes,Yes,No,3,2,1,1,4,5,12,14
+517ba1cbdaaa,,Male,16,Urban area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,No,No,3,2,1,1,1,2,4,11
+2a826755e03f,,Female,16,Urban area,5th to 9th grade,Under 2 hours,1,No,No,No,No,Yes,No,No,5,3,4,1,1,5,12,11
+3788df1cf31c,,Male,15,Rural area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,No,Yes,5,3,3,1,1,5,2,11
+21795a99f0b5,,Female,15,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,3,1,1,5,4,15
+2b64e90f8359,,Male,17,Rural area,Secondary,2 to 5 hours,0,No,No,No,No,Yes,No,No,5,4,5,2,4,5,2,10
+2beb1bd8de32,,Female,16,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,No,No,5,1,3,1,1,3,0,13
+03f1734fbd05,,Male,18,Urban area,Secondary,Under 2 hours,0,No,No,No,Yes,Yes,Yes,Yes,3,3,4,4,5,4,2,12
+54640141ffc7,,Female,18,Urban area,Secondary,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,3,5,1,5,10,11
+423958dbb2e1,,Female,16,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,Yes,Yes,No,Yes,3,3,3,1,2,1,8,11
+fa7cb4b4728b,,Female,16,Urban area,Secondary,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,2,1,1,5,4,10
+8c36fd7fc7a3,,Male,16,Urban area,Primary (up to 4th grade),2 to 5 hours,2,No,No,No,No,Yes,No,Yes,4,4,4,1,3,5,0,10
+0faf62ee13d2,,Female,15,Urban area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,4,3,2,1,1,5,6,14
+7f2c06d1ba83,,Female,15,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,No,No,Yes,Yes,Yes,Yes,5,5,5,1,1,1,2,9
+f8db44a282dd,,Male,15,Urban area,Higher education,Over 10 hours,0,Yes,Yes,No,No,Yes,Yes,No,2,2,2,1,1,3,6,11
+aa093de3d6ee,,Female,15,Urban area,Secondary,2 to 5 hours,0,No,No,No,No,Yes,No,Yes,1,3,2,2,3,1,24,9
+ed861a38c3c0,,Male,16,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,3,1,3,5,0,13
+eb2bd1badb92,,Male,16,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,2,3,3,2,2,2,4,11
+3d0e627f7ed9,,Female,15,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,2,2,1,1,5,2,13
+f8a14ee99875,,Female,16,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,No,Yes,Yes,No,3,4,4,3,3,1,4,11
+ec3de06af5c4,,Male,17,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,5,4,5,1,2,5,22,6
+e7243db80d7a,,Female,15,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,2,1,2,5,0,12
+98d6317d52e9,,Female,15,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,Yes,No,Yes,Yes,4,4,2,1,1,5,0,10
+3def779cd3b3,,Female,15,Urban area,Secondary,2 to 5 hours,1,No,Yes,No,No,Yes,Yes,No,3,3,2,1,1,3,2,11
+03a6eb0ce753,,Female,15,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,2,1,1,5,6,13
+b4d25fa8335e,,Female,15,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,No,Yes,No,Yes,2,3,4,2,4,1,6,11
+640795b5d7a0,,Male,16,Urban area,Higher education,Under 2 hours,0,No,Yes,No,No,No,Yes,Yes,3,3,2,2,1,5,16,8
+dc014189ee37,,Male,15,Urban area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,Yes,No,4,5,5,2,5,5,0,11
+5f3d6d6ef58c,,Male,18,Urban area,Primary (up to 4th grade),Under 2 hours,2,No,No,No,No,No,Yes,Yes,2,3,5,2,5,4,0,0
+1f161b3652f7,,Male,16,Urban area,5th to 9th grade,Under 2 hours,1,No,No,No,Yes,Yes,No,Yes,4,4,4,3,5,5,6,10
+446cbaa540e9,,Female,15,Rural area,Secondary,5 to 10 hours,0,No,Yes,Yes,Yes,Yes,Yes,Yes,4,2,1,2,3,3,2,13
+d3d26b8d4d3e,,Male,19,Urban area,Secondary,Under 2 hours,0,No,Yes,No,No,No,Yes,Yes,4,5,4,1,1,4,6,11
+09c66f964728,,Female,17,Urban area,Higher education,Under 2 hours,0,Yes,Yes,No,No,Yes,No,Yes,4,2,1,1,1,4,0,13
+3332d4eedd25,,Male,15,Rural area,5th to 9th grade,2 to 5 hours,0,Yes,No,Yes,Yes,Yes,No,No,4,4,4,1,1,1,0,8
+5eb761b1ee36,,Male,17,Rural area,Primary (up to 4th grade),Under 2 hours,3 or more,No,No,No,No,Yes,No,No,2,2,2,3,3,5,14,10
+1b89b12e3eaf,,Female,18,Rural area,Primary (up to 4th grade),Under 2 hours,3 or more,No,Yes,No,Yes,Yes,No,No,5,2,5,1,5,4,6,11
+98fad1a93e72,,Male,16,Rural area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,No,No,4,2,2,1,2,3,4,11
+5f04698e3e6a,,Male,16,Urban area,Secondary,2 to 5 hours,1,No,Yes,No,No,Yes,Yes,Yes,4,5,5,4,4,5,0,1
+628c07d1eebc,,Male,16,Urban area,Primary (up to 4th grade),Under 2 hours,2,No,No,No,No,Yes,Yes,No,4,4,5,3,5,5,0,10
+9f48a2621f25,,Male,17,Rural area,5th to 9th grade,Under 2 hours,1,No,No,Yes,Yes,No,Yes,Yes,3,3,2,2,2,5,8,9
+c1d63458db90,,Male,17,Rural area,Secondary,2 to 5 hours,2,Yes,Yes,No,No,Yes,Yes,Yes,4,4,4,1,4,3,4,8
+19b1b9c4f963,,Male,15,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,Yes,Yes,No,No,4,4,4,2,4,5,2,10
+54e3204e9d60,,Male,16,Urban area,Primary (up to 4th grade),Under 2 hours,1,No,No,No,No,No,Yes,No,5,3,3,1,4,2,2,8
+dc25157e493d,,Male,17,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,Yes,No,No,Yes,5,3,5,1,5,5,0,8
+19605d07c43e,,Male,17,Urban area,Secondary,Under 2 hours,3 or more,No,Yes,No,Yes,No,No,No,4,5,2,1,1,2,10,8
+96635a0b243d,,Male,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,No,No,Yes,No,4,3,5,2,4,4,0,11
+287ab8816eed,,Female,16,Urban area,Higher education,2 to 5 hours,0,No,No,No,No,Yes,Yes,Yes,4,2,3,1,1,3,0,18
+4586cc8c7d5e,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,5,1,5,1,1,4,0,13
+14d2bb934e42,,Female,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,4,2,1,1,3,0,17
+72822eadf620,,Male,16,Urban area,Secondary,Under 2 hours,1,No,Yes,No,Yes,Yes,Yes,No,3,4,5,2,4,2,4,10
+ae9655edaf3b,,Male,16,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,2,1,1,3,0,18
+30cdd7fe2df4,,Male,17,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,4,4,1,3,5,0,10
+7aa0509604d9,,Female,16,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,3,5,1,1,3,0,13
+5fa6befccda8,,Female,16,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,4,5,1,1,4,0,15
+b5ac1bb491d0,,Male,17,Urban area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,4,4,4,4,4,4,0,11
+fc71c0c09049,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,3,4,4,1,4,5,0,14
+45d304dece1f,,Male,17,Urban area,Secondary,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,4,3,4,1,4,4,4,10
+d8cc09b9b81a,,Male,16,Rural area,Higher education,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,3,3,4,3,8,11
+f18a67e2bc4b,,Male,17,Urban area,Higher education,2 to 5 hours,0,No,Yes,Yes,Yes,Yes,Yes,Yes,5,2,3,1,1,2,4,13
+50aa26ecbf16,,Male,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,Yes,Yes,Yes,Yes,No,3,4,3,2,3,3,4,11
+b411be75f167,,Male,16,Urban area,Secondary,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,2,3,1,2,3,0,13
+ea18b7e93794,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,No,No,5,4,2,2,3,5,0,17
+6c5fb0deafe3,,Female,17,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,5,3,3,2,3,1,32,14
+e254dca19c4e,,Female,16,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,1,2,2,1,2,1,8,16
+3f27d82a0e8c,,Male,17,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,4,2,3,4,6,14
+34198568edb8,,Male,16,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,3,3,3,1,2,3,0,11
+940f15763b3b,,Male,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,2,3,1,2,5,0,16
+162e0c392825,,Female,17,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,3,3,3,1,3,3,10,14
+2005ead327e2,,Male,17,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,No,Yes,No,No,3,1,3,1,5,3,6,10
+f1e7118389fd,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,No,Yes,Yes,No,4,3,3,1,1,2,6,13
+7ae7387a1fb9,,Female,17,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,5,3,3,1,1,3,0,12
+213f8ee30712,,Male,17,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,4,4,4,4,5,5,16,12
+7ec4024fbbcc,,Male,16,Rural area,Secondary,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,2,3,4,5,0,10
+b5fd3871b31a,,Male,16,Urban area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,Yes,No,5,3,3,1,1,3,0,12
+e0561714510e,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,3,2,1,1,5,8,16
+c56327c63b2d,,Male,17,Urban area,Higher education,Under 2 hours,0,No,No,No,No,Yes,Yes,No,5,2,3,1,2,5,4,14
+f45fc493a54d,,Male,16,Rural area,Secondary,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,3,3,4,3,5,3,16,12
+23f94ef8ee0a,,Female,17,Urban area,Higher education,Under 2 hours,1,No,Yes,No,No,Yes,Yes,No,4,2,4,2,3,2,30,16
+4ec04baee504,,Female,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,5,2,1,2,3,0,11
+04ee8fc1bf5c,,Female,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,5,1,5,2,2,15
+e450a87a8bc0,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,Yes,Yes,No,Yes,Yes,No,No,4,4,3,1,3,4,4,12
+ba73760ba242,,Female,17,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,No,No,4,4,4,1,3,1,0,15
+f45512ff5183,,Female,17,Rural area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,5,3,2,1,2,3,21,13
+bd92860b2fd1,,Female,16,Rural area,5th to 9th grade,Over 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,5,1,1,5,6,13
+a4a517e99482,,Female,17,Urban area,Secondary,5 to 10 hours,1,No,Yes,Yes,No,Yes,Yes,Yes,4,4,3,3,4,5,14,8
+def40074f38c,,Female,16,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,2,3,3,2,2,4,2,12
+8b7a2b99c5c6,,Female,16,Urban area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,1,3,2,1,1,1,4,15
+4e820e58233c,,Female,16,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,No,Yes,No,No,4,3,2,1,4,5,2,13
+b18d85a07f05,,Female,17,Rural area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,4,2,1,1,4,0,12
+c52f92bc439c,,Female,19,Urban area,Secondary,Over 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,3,1,2,3,4,12
+61598a6fe03a,,Male,17,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,5,3,5,4,5,3,15,12
+7d9f2c675639,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,Yes,Yes,No,No,Yes,Yes,No,3,3,4,1,1,4,0,13
+930c264ad004,,Male,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,4,4,2,4,5,10,11
+195efc9f5936,,Female,17,Rural area,Higher education,Under 2 hours,0,No,Yes,No,No,Yes,No,No,5,2,1,1,2,3,6,11
+dc54aa307591,,Female,17,Urban area,Secondary,2 to 5 hours,0,No,No,No,No,Yes,Yes,No,4,4,4,1,3,1,2,15
+a7a81ecd6001,,Female,17,Urban area,Higher education,2 to 5 hours,0,No,No,No,No,Yes,Yes,Yes,3,4,5,2,4,1,16,10
+c449b1b02c88,,Male,18,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,3,2,4,2,4,4,10,10
+778a3c8d99c4,,Female,17,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,Yes,No,No,3,3,3,1,4,3,4,13
+eccfc927727d,,Female,17,Urban area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,3,1,1,4,0,13
+92d14ba05e81,,Female,17,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,2,5,1,2,5,0,11
+541a4c8e5cf0,,Female,17,Urban area,Primary (up to 4th grade),5 to 10 hours,0,No,Yes,No,Yes,Yes,No,Yes,4,3,4,1,1,5,12,12
+27ebe6a6d0dd,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,Yes,No,No,No,Yes,Yes,No,2,3,1,1,1,3,0,14
+7d3c101bf301,,Male,18,Urban area,5th to 9th grade,2 to 5 hours,3 or more,No,Yes,Yes,No,Yes,Yes,No,3,3,3,5,5,4,9,10
+f3621f04ff24,,Female,16,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,2,1,1,5,4,16
+9f756398f78b,,Female,18,Rural area,Secondary,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,5,3,3,1,1,4,4,8
+e3894da5d715,,Female,17,Urban area,Secondary,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,5,3,4,1,3,3,2,17
+2d1450c125f9,,Male,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,5,3,3,1,3,3,0,11
+30a8da08027e,,Male,18,Urban area,5th to 9th grade,2 to 5 hours,0,Yes,Yes,No,Yes,Yes,Yes,Yes,4,3,2,4,5,3,2,11
+9fda830d8865,,Female,17,Urban area,5th to 9th grade,5 to 10 hours,0,No,No,No,Yes,Yes,Yes,Yes,3,2,3,1,2,3,0,16
+c6fd876e16f2,,Female,17,Urban area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,3,2,3,1,2,3,0,12
+04a096aba512,,Male,17,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,5,2,1,1,1,0,13
+8f3956d7634f,,Male,17,Urban area,Higher education,2 to 5 hours,0,Yes,Yes,No,Yes,Yes,Yes,Yes,4,5,5,1,3,2,0,13
+948f84ceb022,,Male,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,2,4,2,4,1,0,14
+7f677ac26b7e,,Male,16,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,3,4,2,1,1,5,2,9
+ed732def6b40,,Male,16,Urban area,Secondary,5 to 10 hours,0,No,No,No,Yes,Yes,Yes,Yes,5,3,3,1,3,2,0,12
+5f36ea0d0c00,,Male,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,4,2,5,5,4,0,16
+f9edac6759c5,,Female,16,Urban area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,Yes,Yes,4,5,2,1,1,5,4,10
+e0908800fd0b,,Female,16,Urban area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,5,3,3,1,2,5,0,13
+84c70ba1fa76,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,1,No,Yes,No,No,Yes,Yes,No,4,3,3,1,1,3,18,10
+43011451dbe6,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,1,No,Yes,No,No,Yes,Yes,Yes,5,3,1,1,1,5,16,10
+05f38d30cbe1,,Female,18,Urban area,Secondary,Under 2 hours,1,No,No,No,No,No,Yes,No,4,1,1,1,1,3,14,7
+82933c617e92,,Male,18,Urban area,5th to 9th grade,Under 2 hours,1,No,Yes,No,Yes,No,Yes,Yes,4,4,3,2,2,1,26,8
+c44120f771f5,,Male,17,Urban area,Higher education,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,2,1,1,2,5,6,9
+f576b5a760a0,,Female,17,Urban area,Secondary,2 to 5 hours,0,No,No,No,Yes,Yes,No,No,5,4,2,1,1,3,4,15
+47ff47341893,,Female,17,Urban area,Primary (up to 4th grade),5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,2,1,2,4,10,10
+868bbc71779e,,Female,16,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,No,No,Yes,No,5,3,5,1,2,5,4,11
+55b4c5b5911d,,Female,17,Rural area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,No,No,2,1,1,1,1,3,2,13
+ae27983b3e49,,Female,17,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,Yes,No,No,Yes,Yes,No,5,5,4,1,1,5,14,8
+480619841da6,,Male,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,No,No,Yes,No,5,5,4,3,5,2,16,8
+417e0617293b,,Female,17,Urban area,5th to 9th grade,Under 2 hours,1,No,Yes,No,No,No,Yes,No,3,1,2,1,1,1,8,10
+9632964624be,,Female,17,Rural area,Primary (up to 4th grade),5 to 10 hours,0,No,No,No,Yes,Yes,Yes,No,4,3,3,1,3,5,4,15
+ae1644daa04d,,Female,17,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,No,No,4,3,2,1,1,4,4,14
+f40e0a5cde2b,,Male,17,Urban area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,2,5,5,1,4,5,8,15
+2dcba0a00e30,,Male,17,Rural area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,3,3,3,2,3,4,0,12
+e88bd07c050a,,Male,16,Urban area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,5,4,5,1,1,3,7,15
+7cc3aa9007ee,,Male,16,Urban area,Higher education,Under 2 hours,0,No,No,Yes,Yes,Yes,Yes,No,5,3,2,1,2,5,4,15
+8b6c75c32e98,,Female,17,Urban area,Higher education,2 to 5 hours,0,No,Yes,Yes,No,Yes,Yes,Yes,5,3,1,1,4,5,2,12
+a73d9397e199,,Male,17,Rural area,Primary (up to 4th grade),5 to 10 hours,0,No,No,No,No,Yes,Yes,Yes,4,3,3,1,1,1,2,15
+5fa5d93957a8,,Female,17,Urban area,Secondary,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,2,2,2,3,5,10,11
+0b462d89a724,,Female,17,Urban area,Primary (up to 4th grade),2 to 5 hours,0,Yes,No,No,No,Yes,No,Yes,4,3,2,1,1,4,10,10
+286388806dbf,,Female,18,Urban area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,4,4,1,1,3,10,11
+870eeb4b151d,,Male,16,Urban area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,Yes,No,4,3,3,1,1,4,7,16
+862931d626ba,,Female,17,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,No,No,4,3,4,1,2,5,4,11
+423b7bafe9c2,,Male,17,Urban area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,Yes,No,5,2,2,1,1,2,2,13
+fc399807cd77,,Male,22,Urban area,Secondary,Under 2 hours,3 or more,No,No,No,No,No,Yes,Yes,5,4,5,5,5,1,12,5
+26426ce66d0e,,Male,18,Rural area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,3,3,1,3,5,8,10
+00b61782c1d2,,Male,16,Urban area,None,Under 2 hours,0,No,No,No,No,Yes,Yes,No,4,3,2,2,4,5,0,11
+abe33b6e3040,,Male,18,Urban area,Secondary,Under 2 hours,0,No,No,No,No,No,Yes,No,4,4,5,2,4,5,8,7
+03f8726dc3d0,,Male,16,Urban area,Secondary,2 to 5 hours,1,Yes,Yes,No,No,Yes,Yes,No,5,3,3,1,3,2,4,10
+da3726c54584,,Male,18,Urban area,5th to 9th grade,Under 2 hours,2,No,No,No,No,No,Yes,No,3,2,5,2,5,5,4,6
+b92ad385f496,,Male,16,Rural area,5th to 9th grade,Under 2 hours,0,No,No,No,Yes,Yes,No,No,3,3,2,1,3,3,2,12
+8388708072d0,,Male,17,Rural area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,Yes,No,4,4,2,2,4,5,0,13
+36ab287416b1,,Male,17,Urban area,Primary (up to 4th grade),Under 2 hours,1,No,Yes,No,Yes,Yes,Yes,No,4,4,4,1,2,5,0,10
+e7f439f0ec2f,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,3,4,1,3,5,2,13
+95dd47f9885a,,Female,17,Urban area,Higher education,Over 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,2,3,1,1,4,2,17
+2a2dc41641ae,,Female,19,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,3,1,1,5,0,11
+7cf70f89ab78,,Male,18,Urban area,5th to 9th grade,2 to 5 hours,1,No,No,No,Yes,No,Yes,No,4,4,5,4,4,5,4,11
+7afaa0fdb142,,Female,17,Rural area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,4,1,3,5,2,14
+e51c6e233010,,Female,18,Urban area,Primary (up to 4th grade),5 to 10 hours,0,No,Yes,No,No,Yes,No,No,4,4,3,2,3,3,4,14
+c1bca17c2590,,Female,18,Rural area,5th to 9th grade,2 to 5 hours,0,Yes,No,No,No,Yes,No,No,3,2,3,1,1,5,4,13
+03a1672f49fc,,Male,19,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,1,1,1,1,4,14
+0aecd40deff9,,Male,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,5,2,4,1,2,4,2,16
+786e0c0a9897,,Male,17,Rural area,5th to 9th grade,Under 2 hours,0,No,No,No,No,No,No,No,5,2,2,1,1,4,0,10
+1b7de1f6557d,,Female,17,Urban area,5th to 9th grade,Over 10 hours,0,No,No,No,Yes,Yes,Yes,Yes,3,4,1,1,1,2,2,12
+3b5eef79d19e,,Female,20,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,Yes,Yes,No,Yes,Yes,1,2,3,1,2,2,8,12
+8a8086ea235c,,Female,18,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,3,1,2,1,3,2,2,15
+852cb02ac5cb,,Male,18,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,2,1,1,3,2,11
+a3e9ed4bcdf1,,Male,18,Rural area,Secondary,5 to 10 hours,0,No,No,No,Yes,Yes,No,No,5,3,2,1,1,3,2,12
+f2ab2ad0ca83,,Female,17,Urban area,Secondary,5 to 10 hours,0,No,No,No,Yes,Yes,No,No,3,2,3,1,1,4,2,13
+56892f547d57,,Female,18,Urban area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,3,1,1,3,0,13
+87a37843e258,,Male,17,Urban area,5th to 9th grade,Under 2 hours,0,No,No,No,No,No,Yes,No,4,4,4,2,3,4,8,9
+b5cba6c21a33,,Male,18,Rural area,Secondary,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,2,5,3,4,1,6,16
+200db16febbc,,Male,17,Urban area,Secondary,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,5,4,4,3,4,5,0,14
+3291ede7c2f8,,Female,18,Rural area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,4,3,4,2,2,4,8,12
+6ee71220aa94,,Male,18,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,5,4,5,1,3,5,4,14
+345b9b8babd6,,Female,18,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,No,Yes,Yes,4,3,5,1,2,3,12,10
+89dcf38190d1,,Female,19,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,5,3,3,5,16,12
+c071e68c8fde,,Female,18,Urban area,5th to 9th grade,Over 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,5,5,1,3,2,10,16
+5a93168b3326,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,No,No,4,4,3,1,1,3,2,13
+8fba928207e7,,Male,17,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,Yes,Yes,No,Yes,3,5,2,2,2,1,2,18
+6cb1f85064cb,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,2,5,1,2,1,8,15
+5fadf751c67d,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,3,3,1,1,1,6,16
+0fbfd95c6de2,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,Yes,Yes,No,No,Yes,Yes,Yes,4,4,4,2,3,5,6,12
+51ab6d33c4fd,,Female,18,Rural area,Secondary,2 to 5 hours,0,No,No,No,No,No,Yes,Yes,4,1,1,1,1,5,15,10
+cafdbb1eb505,,Male,18,Urban area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,3,2,4,1,4,3,6,12
+b8b6d4cd898b,,Female,18,Urban area,Higher education,2 to 5 hours,1,Yes,Yes,No,Yes,Yes,Yes,Yes,2,4,4,1,1,4,2,13
+8d1ab20f065d,,Female,17,Urban area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,2,3,1,1,1,8,15
+c7bcc88c31d5,,Female,19,Rural area,Secondary,2 to 5 hours,1,Yes,Yes,No,No,No,Yes,No,3,3,3,4,3,3,0,10
+84d10c5c0140,,Male,18,Urban area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,4,2,3,1,2,1,0,10
+8c6a8b664f26,,Male,18,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,No,No,Yes,No,3,4,4,2,4,4,10,11
+06a014f57dda,,Male,17,Urban area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,5,4,2,4,5,22,10
+efbc57f899a5,,Male,17,Urban area,Secondary,Under 2 hours,0,No,No,No,No,Yes,Yes,No,4,4,4,3,4,3,18,13
+4bf4c7b2b966,,Female,18,Rural area,Primary (up to 4th grade),Over 10 hours,0,No,Yes,No,Yes,Yes,No,No,5,2,2,1,1,3,2,18
+1e476b8f9c96,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,0,Yes,No,No,Yes,Yes,Yes,No,5,4,4,1,1,4,0,13
+a36ae718efed,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,5,4,5,1,2,5,12,14
+811bc0844004,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,3,1,1,1,5,10,14
+96ecfc40d296,,Male,17,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,No,Yes,Yes,No,4,3,3,1,2,4,0,12
+fce8b8865e85,,Female,18,Urban area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,3,1,2,2,0,18
+6f2d1e24ca69,,Female,17,Urban area,Primary (up to 4th grade),5 to 10 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,3,1,1,3,0,14
+3483c1ccc717,,Male,18,Urban area,5th to 9th grade,5 to 10 hours,0,No,No,No,Yes,Yes,Yes,No,4,2,4,1,3,2,0,15
+188461c93a52,,Male,18,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,4,3,1,1,2,0,17
+cdc9237d8c43,,Male,18,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,2,1,4,5,2,16
+6eb454d7d46c,,Female,17,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,No,4,2,2,1,2,3,0,18
+5d1f8c949e6c,,Female,17,Rural area,Secondary,Over 10 hours,0,No,Yes,No,No,Yes,No,No,3,1,2,1,1,3,0,19
+23456a1c0926,,Male,18,Rural area,Secondary,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,4,2,1,1,4,0,15
+3694fdb411d1,,Male,17,Urban area,Secondary,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,3,1,3,5,0,15
+63a49de54a32,,Female,19,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,2,3,4,2,3,2,2,13
+83b32b516e53,,Female,18,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,4,5,1,2,2,0,14
+19d09a88f6fc,,Female,18,Urban area,Higher education,Over 10 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,3,1,1,3,0,17
+8aeff4eb15dd,,Male,18,Urban area,Higher education,Under 2 hours,0,No,Yes,No,No,Yes,Yes,Yes,1,4,2,2,2,1,0,17
+6c194ba72dbd,,Female,18,Urban area,Higher education,2 to 5 hours,0,No,Yes,Yes,No,Yes,Yes,Yes,4,2,4,1,1,4,0,15
+669f765047bf,,Male,17,Urban area,Higher education,Under 2 hours,0,No,No,No,No,Yes,Yes,No,4,1,1,2,2,5,0,13
+b46881e0e4a4,,Female,17,Rural area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,4,1,1,5,0,8
+b06f0a882e8f,,Female,17,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,3,1,1,3,0,16
+cc6518045cf9,,Female,17,Urban area,Secondary,Over 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,2,2,1,2,5,0,18
+e69ff24a0274,,Male,19,Rural area,5th to 9th grade,5 to 10 hours,1,No,No,No,Yes,Yes,Yes,Yes,4,3,1,1,1,5,0,11
+3361ba27b064,,Male,20,Urban area,Secondary,Under 2 hours,2,No,No,No,Yes,Yes,No,No,5,5,3,1,1,5,0,15
+ee9482b5dcf1,,Male,19,Rural area,Secondary,2 to 5 hours,0,No,No,No,Yes,Yes,No,Yes,4,5,3,1,2,5,0,11
+84f4e6622c0e,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,0,Yes,Yes,No,No,Yes,No,Yes,3,4,4,1,2,5,2,11
+f5bad27ca76a,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,3,1,2,1,2,15
+88245008f3da,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,2,1,1,1,3,2,14
+5620b899d335,,Female,17,Rural area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,4,4,4,1,1,5,2,17
+7807e1019859,,Female,18,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,4,1,1,5,2,17
+0f005e1ac5d3,,Female,18,Urban area,Higher education,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,3,2,4,1,4,1,8,15
+ab53d82b2d8b,,Female,17,Rural area,Secondary,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,4,2,5,5,2,17
+984a152b27ef,,Female,18,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,1,4,1,1,3,8,14
+7ea07940bf1e,,Male,19,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,5,4,4,1,1,1,9,10
+f4e6e37fdbcc,,Female,18,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,4,3,3,5,0,13
+663ced328ea9,,Female,18,Urban area,Secondary,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,5,4,4,1,1,1,4,14
+887b58fbc3ec,,Female,17,Urban area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,5,3,4,1,2,5,2,17
+d217fe191234,,Female,17,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,5,2,2,1,2,5,14,17
+1216b1595ee3,,Female,17,Urban area,Secondary,2 to 5 hours,0,Yes,Yes,No,No,Yes,Yes,No,5,3,3,1,1,5,0,13
+e111aecd962b,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,4,2,3,2,2,2,2,14
+13744494388b,,Male,18,Urban area,Higher education,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,4,2,5,3,4,5,2,11
+007d00df9661,,Female,19,Urban area,Primary (up to 4th grade),5 to 10 hours,0,No,No,No,Yes,No,No,Yes,1,5,5,4,3,5,12,11
+00c0b1136b59,,Female,19,Urban area,Primary (up to 4th grade),2 to 5 hours,2,No,Yes,No,No,Yes,Yes,Yes,5,3,4,1,1,4,2,9
+3757aee0fe6f,,Female,18,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,5,2,4,5,2,10
+23b5ff0894bb,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,No,Yes,4,2,2,1,1,3,4,13
+5f2c80d377ab,,Female,17,Rural area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,3,3,2,2,2,3,0,10
+e1bdb5fbc3a5,,Female,17,Urban area,Secondary,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,No,3,4,3,2,3,5,0,17
+864ce1ee88a6,,Female,17,Urban area,None,5 to 10 hours,0,No,No,No,No,Yes,Yes,No,3,3,3,2,3,2,0,15
+5070bae383e6,,Female,18,Urban area,Primary (up to 4th grade),5 to 10 hours,0,No,No,No,Yes,Yes,Yes,No,4,5,5,1,2,2,0,14
+6aa04d7f2f26,,Male,18,Urban area,Higher education,5 to 10 hours,0,No,No,No,Yes,Yes,Yes,No,4,3,3,2,2,3,0,13
+699246eccbd4,,Male,17,Urban area,Secondary,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,4,3,5,3,5,5,0,17
+282b24c0df87,,Male,17,Rural area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,5,5,5,4,2,10
+46066b4054c8,,Female,17,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,4,4,1,3,4,0,13
+45ee282e8bd5,,Female,17,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,3,3,1,2,4,4,15
+1846c33e3986,,Female,17,Urban area,Secondary,Under 2 hours,0,No,Yes,Yes,Yes,Yes,Yes,No,4,2,5,2,5,5,2,11
+b96e55ec0ed3,,Male,18,Urban area,5th to 9th grade,Over 10 hours,0,No,Yes,Yes,Yes,Yes,Yes,No,4,5,5,2,4,5,0,12
+9653e0db087a,,Male,19,Rural area,Secondary,Under 2 hours,0,No,Yes,No,No,Yes,No,Yes,5,3,4,2,2,5,0,10
+53fac6ba31e2,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,No,Yes,4,2,5,1,1,2,2,10
+1deda29f0ff3,,Female,17,Rural area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,4,3,1,1,5,0,15
+77cb4e24459d,,Male,18,Urban area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,Yes,No,5,4,2,1,2,5,6,15
+3c41f901590e,,Female,18,Urban area,Secondary,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,5,3,4,1,1,4,8,12
+07894290b169,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,3,3,1,1,2,0,12
+35b5ee66d0a3,,Female,18,Rural area,5th to 9th grade,Over 10 hours,0,No,No,No,Yes,Yes,No,No,4,4,4,1,1,4,6,14
+d5ae64243aee,,Female,17,Urban area,Secondary,5 to 10 hours,0,No,No,No,No,Yes,Yes,No,4,4,5,1,3,5,8,14
+7e55ebcf41f6,,Female,17,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,3,2,2,3,2,0,15
+4e4119929401,,Female,18,Urban area,Secondary,Over 10 hours,0,No,Yes,No,No,Yes,Yes,No,5,3,3,1,1,1,4,15
+4d78a4872a7d,,Female,17,Rural area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,3,2,3,2,0,16
+774a8746e472,,Male,18,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,3,2,2,2,0,13
+ee33d609e399,,Male,18,Urban area,Secondary,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,3,3,1,3,5,6,17
+68c7f8c1dfbe,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,3,3,1,1,2,4,18,14
+90a15017470b,,Female,18,Urban area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,3,1,2,3,0,14
+1e66ac737272,,Female,18,Urban area,Secondary,5 to 10 hours,0,No,No,No,No,Yes,Yes,Yes,5,4,3,2,3,1,4,17
+1ed2286226c4,,Male,18,Rural area,Higher education,5 to 10 hours,0,No,No,No,No,Yes,Yes,Yes,5,3,2,1,2,4,4,17
+f0726051dc23,,Male,18,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,5,4,5,2,3,5,0,14
+733e4d2180b9,,Female,17,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,4,3,1,3,4,0,13
+8caa8d1e268a,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,3,4,2,2,1,10,15
+3015f49db50a,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,5,2,4,4,4,16
+a26f31de6910,,Female,19,Urban area,5th to 9th grade,Under 2 hours,1,No,No,No,No,No,Yes,No,2,2,3,3,4,5,16,11
+59602c5fd6a4,,Female,17,Urban area,Secondary,Under 2 hours,1,No,Yes,Yes,No,Yes,Yes,Yes,4,1,2,1,1,3,6,13
+06fc8ff538a2,,Female,21,Urban area,Higher education,5 to 10 hours,2,No,No,Yes,Yes,Yes,Yes,No,3,3,2,1,1,5,0,12
+1c8de46b3d0e,,Male,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,No,Yes,No,4,4,4,1,3,3,11,12
+1abfa93b78fa,,Male,18,Urban area,Secondary,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,3,5,1,4,2,9,15
+dade0c9fa784,,Female,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,4,1,3,4,0,17
+02401d75ddc0,,Male,17,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,2,1,2,4,2,15
+1351d002121f,,Female,18,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,2,2,1,1,3,0,17
+8436d0e9f059,,Male,21,Rural area,Primary (up to 4th grade),2 to 5 hours,2,No,Yes,No,Yes,No,Yes,Yes,5,3,3,5,2,4,21,10
+f69b296373c0,,Female,20,Rural area,Primary (up to 4th grade),5 to 10 hours,0,No,No,No,No,Yes,Yes,Yes,3,2,2,1,3,3,8,15
+c304d2867d0d,,Female,19,Urban area,Higher education,Under 2 hours,1,No,Yes,No,No,Yes,Yes,Yes,3,2,5,4,4,5,5,11
+f3e663e05107,,Male,17,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,4,1,2,5,10,18
+f775d249caf6,,Female,18,Urban area,Secondary,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,3,4,1,2,2,5,17
+16dce02b8eb5,,Male,18,Rural area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,Yes,No,3,1,3,4,5,4,13,14
+970abdf09370,,Male,19,Urban area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,Yes,No,5,3,4,1,4,4,10,11
+92fd325dc258,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,1,4,1,3,4,10,17
+1bac0ada8b26,,Female,20,Urban area,Primary (up to 4th grade),Under 2 hours,1,Yes,No,No,No,Yes,Yes,Yes,5,3,1,1,1,5,5,10
+4f9bee20e951,,Female,18,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,3,1,2,1,2,1,4,13
+5c2f44956049,,Female,16,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,No,No,Yes,Yes,4,3,3,1,3,5,11,11
+2941fbad72aa,,Female,16,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,4,4,1,1,5,0,12
+78c3f52a6376,,Female,15,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,Yes,No,No,Yes,No,Yes,4,1,3,1,1,2,6,10
+dacb1edf7af5,,Female,15,Rural area,Secondary,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,5,4,4,2,3,5,4,11
+43cd586a2cfe,,Female,16,Rural area,5th to 9th grade,2 to 5 hours,0,No,No,No,No,Yes,No,No,4,5,2,1,2,5,0,17
+f329b62e7b90,,Female,15,Rural area,5th to 9th grade,Under 2 hours,0,No,No,No,No,No,No,No,1,3,4,1,1,1,0,9
+8403bf65a8e8,,Male,16,Rural area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,No,No,5,3,2,1,3,2,5,11
+b7ca84bd3923,,Male,16,Urban area,Primary (up to 4th grade),5 to 10 hours,0,Yes,No,No,No,Yes,Yes,No,4,4,3,1,1,5,0,11
+f371139667f7,,Female,17,Rural area,Secondary,2 to 5 hours,1,No,No,No,No,Yes,No,Yes,4,5,4,1,2,5,0,10
+fe100928598d,,Female,17,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,Yes,No,No,No,Yes,No,5,4,4,2,2,5,0,7
+c61bd8ac9c53,,Female,15,Rural area,Higher education,Under 2 hours,0,No,No,No,No,Yes,Yes,Yes,1,5,1,3,5,5,0,14
+f1b342905562,,Female,16,Urban area,5th to 9th grade,Over 10 hours,0,No,No,No,Yes,No,No,Yes,1,2,1,1,1,1,4,11
+8fbc0e96daf8,,Female,15,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,5,4,3,1,2,4,0,10
+9a3b859df0d2,,Female,15,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,Yes,No,No,Yes,Yes,Yes,4,4,3,1,2,2,4,8
+b08d4cdeca62,,Female,16,Rural area,None,Under 2 hours,0,No,Yes,No,Yes,Yes,No,No,3,2,3,1,2,2,0,12
+ae553307b319,,Female,17,Rural area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,5,5,5,1,3,3,2,12
+792734e36954,,Female,15,Rural area,Secondary,Under 2 hours,0,No,No,No,No,Yes,Yes,No,4,1,3,1,1,4,0,16
+e1463bb75baa,,Male,16,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,Yes,Yes,No,Yes,5,4,5,4,5,3,0,0
+926b52092589,,Male,17,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,Yes,No,Yes,Yes,No,4,4,3,2,4,5,4,9
+92efa028dbe6,,Male,15,Rural area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,4,1,2,2,0,14
+8a44030f90b8,,Male,15,Rural area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,4,1,2,2,7,8
+8db9dbe64656,,Male,16,Rural area,Secondary,2 to 5 hours,0,No,No,No,No,Yes,No,No,3,4,5,1,2,5,4,11
+bb8a68e27fd2,,Male,15,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,Yes,Yes,No,Yes,5,4,5,2,4,4,8,9
+4a102c7ae5d9,,Male,15,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,3,1,1,5,0,11
+ae0e74de5831,,Male,17,Rural area,5th to 9th grade,Under 2 hours,0,No,No,No,Yes,No,No,Yes,5,5,5,5,5,3,8,9
+0c0452009b7f,,Female,16,Rural area,Higher education,5 to 10 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,2,2,1,1,4,6,17
+3087f69c42cb,,Female,15,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,No,Yes,No,No,5,1,2,1,1,1,3,13
+ba836d866d18,,Female,16,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,5,4,1,2,1,2,15
+b0d3743e3a80,,Male,16,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,No,Yes,No,No,4,3,3,1,1,5,0,11
+2b03c57dc1e2,,Female,16,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,5,1,1,4,4,11
+6485111d92b7,,Female,16,Urban area,Primary (up to 4th grade),5 to 10 hours,1,No,Yes,No,No,Yes,No,No,1,3,2,1,2,4,0,8
+0ad1da70e80d,,Female,16,Urban area,Primary (up to 4th grade),5 to 10 hours,1,No,Yes,No,No,Yes,No,No,1,3,2,1,2,4,3,8
+7f04bbc332f6,,Female,15,Urban area,5th to 9th grade,2 to 5 hours,0,Yes,Yes,No,No,Yes,Yes,No,4,4,2,3,3,2,0,9
+678a22751872,,Female,16,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,No,Yes,5,4,3,2,1,2,0,15
+ba18bce6bfdd,,Male,17,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,5,5,5,5,3,4,11
+9e9b462dc185,,Female,16,Rural area,Primary (up to 4th grade),Over 10 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,2,1,1,1,0,13
+4f138a24cd5a,,Female,16,Rural area,Primary (up to 4th grade),5 to 10 hours,0,Yes,Yes,No,No,Yes,No,No,4,4,3,1,1,5,2,10
+8d041b9098fe,,Female,15,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,3,1,1,2,1,11
+7cd9b1eba75e,,Female,16,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,2,2,4,3,2,0,14
+0a462507280e,,Female,15,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,No,No,4,2,1,1,2,2,0,14
+7fd9c4d1cad5,,Female,15,Rural area,5th to 9th grade,5 to 10 hours,0,Yes,Yes,No,No,Yes,No,No,4,4,3,2,2,5,2,12
+f261f74731cc,,Male,16,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,Yes,Yes,No,No,3,4,4,3,4,5,6,11
+747c10a536d9,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,1,No,Yes,No,Yes,Yes,Yes,Yes,3,4,4,2,3,5,9,8
+2643c87ebd05,,Male,15,Urban area,Secondary,Under 2 hours,0,No,Yes,No,No,Yes,No,No,3,2,3,1,3,4,0,11
+91b6446c89b3,,Female,16,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,4,1,1,2,1,14
+6619adc1fa5e,,Male,15,Urban area,5th to 9th grade,Under 2 hours,0,No,No,No,No,Yes,No,No,4,3,3,1,2,4,1,13
+1c9059c3b9c0,,Male,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,No,Yes,4,3,1,1,1,3,0,13
+df3ccf2a8b60,,Female,15,Rural area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,5,4,1,1,1,4,12
+1815082d5e38,,Female,16,Rural area,5th to 9th grade,2 to 5 hours,1,No,Yes,No,Yes,Yes,No,No,4,4,4,2,3,5,2,12
+07ab9dd1f56d,,Female,16,Rural area,5th to 9th grade,Under 2 hours,0,No,Yes,No,Yes,Yes,No,Yes,4,3,2,1,1,4,0,16
+70cdf464f043,,Male,16,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,2,4,3,2,3,4,4,10
+42eb385892ef,,Male,15,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,2,4,3,5,3,2,11
+98307fc153a0,,Female,15,Urban area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,Yes,Yes,No,No,5,3,2,1,1,4,0,14
+689995142fbf,,Female,16,Rural area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,Yes,Yes,Yes,5,4,3,1,1,5,2,8
+598553779f0c,,Male,15,Urban area,Secondary,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,3,3,2,4,3,11,11
+a2d85ba99068,,Female,16,Rural area,Primary (up to 4th grade),2 to 5 hours,3 or more,Yes,Yes,No,No,Yes,No,No,3,4,3,1,1,1,0,8
+ffd5a2d03985,,Female,17,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,Yes,No,No,No,4,5,3,1,1,5,4,10
+431bdfc639bd,,Female,19,Urban area,5th to 9th grade,Under 2 hours,1,No,No,No,No,No,Yes,Yes,4,4,4,1,1,2,0,10
+3d97869fb4a7,,Female,17,Rural area,5th to 9th grade,Under 2 hours,0,No,Yes,No,Yes,No,No,Yes,5,5,3,1,1,3,2,11
+a5475822f7d1,,Female,15,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,No,No,No,Yes,5,2,1,1,3,4,0,9
+0ac8acb80eb3,,Female,16,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,No,Yes,No,3,4,5,1,2,1,1,11
+39776bf8998f,,Female,16,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,No,No,No,4,3,4,1,2,1,6,8
+bc69fe5ec350,,Female,17,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,5,1,2,4,0,11
+2d33f88c616d,,Female,16,Urban area,5th to 9th grade,Under 2 hours,1,No,Yes,Yes,Yes,Yes,Yes,No,4,4,3,1,4,3,1,10
+32b5c793c080,,Female,18,Rural area,Secondary,5 to 10 hours,2,No,Yes,No,No,No,No,Yes,3,3,2,1,1,2,6,10
+ea92e346ac5c,,Female,19,Urban area,Primary (up to 4th grade),5 to 10 hours,1,No,No,No,Yes,No,No,Yes,5,3,1,1,1,3,6,9
+67b8b037c31a,,Male,18,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,No,No,Yes,No,Yes,No,4,4,3,3,4,4,0,10
+2898046c817f,,Female,18,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,No,No,No,No,Yes,Yes,3,2,3,1,1,2,4,10
+e590f0dd8546,,Female,19,Urban area,Primary (up to 4th grade),2 to 5 hours,1,No,Yes,No,No,Yes,Yes,Yes,1,1,4,4,1,1,12,9
+93ee111928f3,,Female,16,Rural area,5th to 9th grade,2 to 5 hours,0,No,No,No,No,Yes,No,Yes,3,3,2,1,1,3,2,10
+19ca74fdfd8b,,Female,17,Urban area,None,Under 2 hours,0,No,No,No,Yes,Yes,No,No,2,4,4,3,5,5,5,10
+1f4eb49d6048,,Female,16,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,Yes,No,Yes,No,4,4,5,1,3,3,0,9
+6d3a70a6dc4b,,Female,16,Urban area,Secondary,Under 2 hours,0,No,No,No,Yes,No,Yes,Yes,4,5,4,1,1,4,0,13
+0a3d18e4b289,,Female,16,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,4,4,2,2,4,2,14
+6382813306f5,,Male,17,Urban area,Secondary,Over 10 hours,1,No,Yes,Yes,Yes,Yes,No,No,5,4,5,3,4,5,0,10
+089349ac0d8a,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,3,3,1,1,1,0,14
+e66c3b177e79,,Female,16,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,Yes,Yes,Yes,No,Yes,4,2,5,1,2,5,0,16
+f3343e2b5f1d,,Male,17,Urban area,Primary (up to 4th grade),Under 2 hours,1,No,Yes,No,Yes,No,Yes,Yes,5,3,5,5,5,1,12,7
+14faf5404711,,Male,16,Urban area,Higher education,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,4,2,5,1,5,5,8,13
+479637a14d04,,Male,17,Rural area,5th to 9th grade,Over 10 hours,1,No,Yes,No,No,Yes,No,No,1,3,5,3,5,3,2,9
+23cabef10283,,Female,16,Urban area,Primary (up to 4th grade),Over 10 hours,0,Yes,Yes,No,Yes,Yes,Yes,No,2,2,1,1,1,5,0,14
+84d6dcb8cf86,,Female,19,Urban area,5th to 9th grade,5 to 10 hours,0,No,No,No,No,Yes,Yes,Yes,5,4,5,1,1,1,0,13
+66787de793cb,,Female,17,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,4,5,1,2,5,0,11
+fccf232b4026,,Female,20,Urban area,Secondary,2 to 5 hours,1,No,No,No,Yes,Yes,Yes,Yes,3,3,4,2,4,3,8,10
+80ac84dd839c,,Female,17,Urban area,Primary (up to 4th grade),5 to 10 hours,0,No,Yes,No,No,Yes,No,Yes,4,3,3,1,1,3,0,10
+f8ea335c94bb,,Male,17,Rural area,5th to 9th grade,Under 2 hours,1,No,Yes,No,No,Yes,Yes,No,4,4,5,1,2,5,0,9
+83822a83087e,,Female,16,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,No,No,5,3,2,1,1,1,0,18
+a5f1f2b02792,,Female,17,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,No,No,5,3,2,1,1,1,0,17
+7c19ea7ca452,,Female,17,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,No,Yes,Yes,Yes,4,4,5,1,1,4,1,10
+b0edddc07320,,Female,18,Rural area,Primary (up to 4th grade),2 to 5 hours,1,No,Yes,No,No,Yes,Yes,Yes,4,3,2,1,1,5,9,7
+c7c768729c93,,Female,16,Urban area,Secondary,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,3,1,3,1,3,1,0,8
+702371b6ff7e,,Female,16,Urban area,Secondary,Under 2 hours,0,No,No,No,No,Yes,Yes,No,3,1,3,1,4,3,2,7
+2361d6bc25f1,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,0,Yes,No,No,No,Yes,No,No,2,3,5,1,4,3,8,10
+8332cf5922cf,,Female,16,Rural area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,3,3,2,3,2,0,16
+c1ae14c74e9a,,Female,16,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,5,4,5,1,4,2,0,15
+9b708213faa1,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,1,No,Yes,No,No,Yes,Yes,No,2,3,2,1,3,1,8,8
+265f4296939b,,Male,16,Rural area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,5,2,1,1,1,2,0,0
+0594e7931aef,,Female,16,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,2,1,3,5,6,8
+52bcbdabd08a,,Female,16,Rural area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,3,3,3,1,1,2,0,10
+f4c899da7adf,,Female,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,3,4,1,2,3,4,8
+892560e2629d,,Male,18,Urban area,Higher education,Over 10 hours,0,No,Yes,No,Yes,No,Yes,Yes,5,5,5,5,5,5,2,6
+a6bf06ad001b,,Female,16,Rural area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,No,No,4,2,1,1,1,2,2,8
+80e4ddb633ca,,Male,17,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,3,1,2,5,0,16
+ab675d3c2ef4,,Female,17,Rural area,Higher education,Under 2 hours,0,No,No,No,No,Yes,Yes,Yes,4,2,3,1,2,5,1,14
+98769b382967,,Male,16,Urban area,5th to 9th grade,5 to 10 hours,0,No,No,No,No,Yes,No,No,5,1,3,2,2,3,0,10
+cff49942c186,,Female,17,Rural area,5th to 9th grade,Under 2 hours,0,No,Yes,Yes,No,Yes,Yes,No,5,1,3,1,2,5,5,9
+9c083b0d1447,,Female,16,Urban area,Higher education,Under 2 hours,0,No,Yes,No,No,Yes,No,No,5,1,3,1,2,5,1,11
+d67086ad1457,,Male,17,Urban area,Secondary,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,1,4,5,5,3,8,9
+b27df4e9d9de,,Male,17,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,No,Yes,Yes,Yes,5,1,3,3,3,1,0,10
+7229089a1d11,,Male,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,No,Yes,Yes,Yes,4,2,2,1,4,5,2,8
+6e71d0cb3405,,Female,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,No,Yes,Yes,Yes,3,2,2,1,1,3,0,16
+6e957b592173,,Male,16,Urban area,Higher education,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,4,1,2,2,5,5,0,12
+8abbc1b91303,,Male,15,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,Yes,Yes,No,No,5,5,5,1,3,5,11,10
+b71433e1bda6,,Male,15,Urban area,5th to 9th grade,Over 10 hours,0,No,Yes,No,Yes,Yes,No,No,5,4,5,2,3,5,8,14
+b0ba39cc4759,,Male,15,Urban area,5th to 9th grade,Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,4,3,3,1,2,5,11,12
+79c36cfeebba,,Female,16,Rural area,5th to 9th grade,5 to 10 hours,0,No,Yes,No,No,Yes,No,Yes,4,3,3,2,2,5,2,11
+b732dc9349d7,,Female,16,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,1,2,4,2,2,1,8,10
+0dad4aa003da,,Female,17,Urban area,Secondary,Under 2 hours,0,No,No,No,No,Yes,No,Yes,4,3,3,2,2,1,5,11
+da0b9e0b5a4e,,Female,17,Rural area,5th to 9th grade,2 to 5 hours,0,Yes,No,Yes,No,Yes,No,No,5,1,3,1,1,5,0,11
+96338e9fc359,,Female,16,Urban area,Higher education,5 to 10 hours,0,No,Yes,No,No,Yes,Yes,Yes,5,3,5,1,4,5,1,12
+a62ee9ea324d,,Male,17,Rural area,Higher education,Under 2 hours,3 or more,No,No,No,Yes,Yes,Yes,Yes,3,3,3,1,3,5,2,8
+66fef05fda32,,Male,17,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,Yes,Yes,No,Yes,5,1,2,3,3,5,2,12
+fc4d76d15715,,Male,17,Urban area,Secondary,2 to 5 hours,1,No,Yes,No,Yes,Yes,Yes,Yes,5,4,4,3,4,5,8,8
+81979c6cbdb0,,Female,17,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,5,2,5,1,1,5,0,16
+5a93536a50c5,,Male,16,Rural area,Higher education,Under 2 hours,0,No,No,No,No,Yes,Yes,No,4,1,2,2,1,2,0,11
+bfe325bb3103,,Female,17,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,5,5,1,2,3,2,11
+4c9749ec4ba7,,Female,17,Rural area,Higher education,2 to 5 hours,0,Yes,Yes,No,No,Yes,Yes,No,4,3,3,2,3,5,0,18
+d2b95386e48b,,Male,16,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,1,2,2,2,5,0,13
+491b927664b8,,Male,17,Urban area,Secondary,2 to 5 hours,0,No,Yes,Yes,No,Yes,Yes,No,4,1,2,2,2,1,0,13
+291cffc76799,,Male,19,Urban area,Primary (up to 4th grade),2 to 5 hours,2,No,Yes,No,Yes,No,Yes,No,4,4,3,3,4,4,2,10
+b1ff5ff7afea,,Male,17,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,No,Yes,No,Yes,4,1,2,1,1,5,4,12
+7770883c2585,,Female,17,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,Yes,No,Yes,Yes,3,5,5,2,2,4,3,10
+7e883c85cdfb,,Female,16,Rural area,Primary (up to 4th grade),5 to 10 hours,0,Yes,Yes,No,No,Yes,Yes,Yes,4,3,4,1,1,3,5,13
+cf3d1a6e3ee0,,Male,16,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,No,Yes,No,No,4,4,4,2,4,5,4,11
+a504288add55,,Female,17,Rural area,Secondary,2 to 5 hours,3 or more,No,Yes,No,Yes,Yes,Yes,Yes,5,4,4,1,1,5,2,10
+bb89fdc60e0a,,Male,17,Rural area,5th to 9th grade,Under 2 hours,0,No,No,No,Yes,No,No,Yes,5,5,5,3,5,5,0,10
+b00ae5a6035a,,Male,18,Rural area,Primary (up to 4th grade),Under 2 hours,1,Yes,Yes,No,No,Yes,No,No,4,3,2,1,1,4,0,13
+493b37aa8cff,,Male,17,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,5,5,1,3,2,0,10
+bb7a1d385e73,,Male,18,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,Yes,Yes,No,No,4,3,3,1,4,5,6,10
+ed10d009a8c5,,Female,16,Rural area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,No,Yes,5,4,3,1,1,1,0,12
+b635bf613ca0,,Male,17,Urban area,5th to 9th grade,Under 2 hours,1,No,No,No,Yes,Yes,No,Yes,1,2,1,2,3,5,0,0
+08f7b8340253,,Male,16,Rural area,Secondary,Under 2 hours,0,No,No,No,No,Yes,Yes,No,4,5,5,2,3,5,2,10
+95e2766b33ed,,Male,16,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,4,5,5,2,4,5,0,9
+0f8adada0ab2,,Male,18,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,Yes,No,No,No,Yes,Yes,5,3,3,2,3,5,2,9
+5fc001de511e,,Male,18,Rural area,Secondary,Under 2 hours,1,No,No,No,No,No,Yes,No,2,3,1,2,2,5,0,0
+9e1a6c585a82,,Male,19,Urban area,Secondary,Under 2 hours,3 or more,No,No,No,Yes,Yes,No,No,3,2,1,1,1,3,4,9
+302e5c1294ad,,Male,18,Urban area,Secondary,2 to 5 hours,2,No,Yes,No,Yes,No,Yes,No,4,4,5,1,3,3,9,8
+a300e4989153,,Male,16,Rural area,5th to 9th grade,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,5,4,3,2,4,4,6,8
+6adb6d88e18b,,Male,19,Urban area,5th to 9th grade,Under 2 hours,3 or more,No,No,No,Yes,No,Yes,Yes,4,4,3,1,3,5,4,9
+6ee27be0c4b8,,Female,16,Urban area,Secondary,2 to 5 hours,2,No,Yes,No,Yes,Yes,No,Yes,2,5,5,1,1,1,8,7
+3c7d84ea3094,,Female,17,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,Yes,Yes,No,No,4,3,2,1,2,5,9,10
+a4e26d648b6a,,Male,20,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,Yes,No,No,No,Yes,Yes,4,4,3,2,4,4,12,10
+e9b16a2c15da,,Female,18,Rural area,Higher education,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,5,4,4,3,4,2,8,10
+e365ef0a0e7c,,Male,18,Rural area,Secondary,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,2,5,5,5,5,5,8,11
+de1e84dcca42,,Male,19,Rural area,Primary (up to 4th grade),2 to 5 hours,1,No,No,No,No,Yes,Yes,No,5,4,4,3,3,2,8,11
+5e670e5a8d1a,,Male,17,Urban area,Secondary,2 to 5 hours,1,No,Yes,No,No,Yes,Yes,No,4,5,4,2,3,3,4,10
+708ed15d1814,,Male,18,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,No,No,Yes,Yes,4,3,3,2,3,3,0,9
+c7e4f26827cd,,Male,19,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,Yes,No,No,Yes,Yes,No,4,4,4,3,3,5,4,10
+53de6620af71,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,2,No,Yes,No,No,Yes,No,No,4,3,3,1,1,5,2,8
+7d60e89fa9dc,,Female,19,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,No,No,No,No,1,4,4,1,1,5,0,7
+8551a214c0f3,,Female,18,Rural area,5th to 9th grade,Under 2 hours,1,No,No,No,No,No,Yes,Yes,5,5,5,1,1,3,0,0
+c905fee4bb6c,,Female,17,Rural area,None,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,3,1,1,5,0,11
+55ad90836f27,,Female,17,Rural area,Secondary,5 to 10 hours,0,No,Yes,Yes,No,No,No,No,4,2,3,2,2,3,5,8
+f84194e58fa8,,Female,17,Urban area,Higher education,2 to 5 hours,0,Yes,Yes,No,Yes,Yes,Yes,No,5,5,5,1,3,5,0,0
+8a47ac42a0db,,Female,18,Rural area,5th to 9th grade,2 to 5 hours,1,No,Yes,No,Yes,Yes,Yes,No,2,3,3,1,2,4,3,8
+ea26207092bf,,Female,17,Urban area,Higher education,Under 2 hours,0,No,Yes,No,No,Yes,No,Yes,3,2,2,1,1,5,0,9
+e5bd86c47998,,Female,17,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,No,Yes,Yes,No,5,5,1,1,1,3,0,10
+4569768e27af,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,2,No,No,No,Yes,Yes,No,Yes,3,4,4,2,2,5,3,7
+5d3bb1ab2053,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,4,3,5,1,1,1,2,14
+8524fecb61a7,,Female,17,Urban area,Secondary,Under 2 hours,0,No,Yes,No,No,Yes,Yes,No,4,4,3,1,1,4,0,13
+4a5fa69a24a0,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,No,Yes,Yes,No,4,4,3,1,2,4,0,14
+365aa83a7551,,Female,18,Urban area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,4,3,5,1,2,1,0,18
+77bbae1f283a,,Male,18,Urban area,Higher education,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,No,5,4,5,1,1,5,3,17
+61761fce519f,,Female,17,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,3,1,2,4,0,18
+48dabb2575f2,,Female,18,Rural area,5th to 9th grade,2 to 5 hours,1,No,No,No,Yes,Yes,No,Yes,4,3,3,1,1,4,0,0
+799a2e02f107,,Male,18,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,No,Yes,No,No,4,1,4,5,5,1,8,11
+335d2603fa71,,Male,18,Rural area,Higher education,Under 2 hours,0,No,Yes,Yes,Yes,Yes,Yes,Yes,2,5,5,1,1,1,5,14
+e1f78cc2b7d6,,Male,17,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,No,No,No,No,4,2,3,3,4,4,4,14
+aea3ccae639d,,Female,18,Urban area,5th to 9th grade,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,1,3,1,1,1,2,4,10
+21e95b436d7e,,Female,18,Urban area,5th to 9th grade,5 to 10 hours,0,No,No,No,No,Yes,Yes,Yes,5,4,5,1,4,3,0,13
+774e2cf8bdda,,Female,18,Rural area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,5,3,1,1,1,5,0,0
+f289f0ed667a,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,1,No,No,No,No,No,No,No,4,4,2,1,2,2,2,10
+ab3f40efb720,,Female,19,Urban area,Primary (up to 4th grade),Under 2 hours,1,No,No,No,No,No,No,No,5,5,5,2,3,2,0,0
+1efd8e0678a3,,Female,17,Urban area,Higher education,Over 10 hours,0,No,No,No,No,Yes,Yes,Yes,4,2,3,3,1,5,0,18
+5df759a5fff2,,Female,17,Rural area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,Yes,5,3,3,1,2,2,5,12
+5a3a8e5d174c,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,No,Yes,No,Yes,5,2,3,1,2,3,2,11
+af0ed03f78a9,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,No,No,No,No,No,4,1,1,1,1,4,0,12
+dd0d34efcf02,,Female,19,Rural area,Primary (up to 4th grade),2 to 5 hours,3 or more,No,Yes,No,Yes,No,No,Yes,3,5,4,1,4,1,0,0
+89717b2cee3b,,Female,18,Rural area,5th to 9th grade,5 to 10 hours,0,No,No,No,No,Yes,Yes,Yes,4,2,1,1,1,4,5,15
+c863f34e6998,,Male,17,Rural area,Higher education,2 to 5 hours,1,No,Yes,Yes,Yes,Yes,Yes,Yes,4,5,5,1,3,2,4,11
+f1bb9a94bfa4,,Female,18,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,No,Yes,5,3,4,1,1,5,0,10
+50ec6d653dd4,,Female,17,Rural area,Higher education,2 to 5 hours,0,No,Yes,Yes,Yes,Yes,Yes,No,4,3,3,1,2,5,2,12
+d1638a7a213d,,Female,17,Urban area,Secondary,2 to 5 hours,0,No,No,No,No,Yes,No,Yes,1,2,3,1,2,5,0,15
+0258bc76391a,,Male,18,Urban area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,No,Yes,Yes,Yes,3,3,2,1,2,3,2,14
+2ff04b7280b3,,Female,18,Urban area,Primary (up to 4th grade),5 to 10 hours,0,No,No,No,No,Yes,Yes,No,5,3,2,1,1,4,0,18
+51f399bd7239,,Female,18,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,No,Yes,No,Yes,4,3,4,1,4,5,0,15
+273ff7c8a95f,,Female,18,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,4,3,2,1,3,3,6,13
+6e91c3e4cc73,,Female,17,Urban area,Higher education,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,2,3,4,1,1,1,4,15
+69e5b9c95886,,Female,17,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,No,Yes,No,No,3,2,2,1,2,3,0,13
+18be604a7087,,Male,18,Rural area,Primary (up to 4th grade),2 to 5 hours,0,No,Yes,Yes,No,Yes,No,No,3,3,4,2,4,3,0,9
+bbdba39519dc,,Male,18,Urban area,Higher education,5 to 10 hours,0,No,No,No,No,Yes,Yes,Yes,4,2,2,2,2,5,0,16
+ab7ce86a5fd3,,Female,17,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,Yes,No,No,Yes,Yes,Yes,5,2,1,1,2,1,0,9
+20b36035703a,,Female,18,Urban area,5th to 9th grade,Under 2 hours,0,No,Yes,No,No,Yes,Yes,Yes,5,2,3,1,2,4,0,10
+f939a6d93736,,Female,18,Rural area,Higher education,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,Yes,3,2,2,4,2,5,0,0
+9cd542074f53,,Male,18,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,Yes,No,Yes,No,Yes,Yes,4,3,3,2,3,3,3,10
+65626d902206,,Female,17,Urban area,5th to 9th grade,5 to 10 hours,0,No,No,No,Yes,Yes,No,Yes,3,4,3,1,1,3,8,12
+282586450a89,,Female,17,Rural area,Primary (up to 4th grade),Under 2 hours,0,No,No,No,Yes,Yes,Yes,No,3,5,5,1,3,1,4,9
+52e09335645a,,Female,18,Rural area,Higher education,5 to 10 hours,0,No,No,No,No,Yes,Yes,No,5,4,4,1,1,1,0,17
+6c03a38eb849,,Female,18,Rural area,Primary (up to 4th grade),5 to 10 hours,0,No,No,No,No,Yes,Yes,No,4,3,2,1,2,4,4,12
+c1d5a10b06b2,,Female,19,Rural area,Primary (up to 4th grade),2 to 5 hours,1,No,Yes,No,No,Yes,Yes,Yes,4,3,3,1,1,3,4,9
+bb382151500a,,Female,18,Rural area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,5,4,3,3,4,2,1,14
+e34ca237788a,,Female,18,Urban area,Secondary,2 to 5 hours,0,No,No,No,No,Yes,Yes,Yes,4,1,3,1,2,1,1,16
+619898ded0d1,,Female,17,Rural area,Secondary,2 to 5 hours,0,No,Yes,No,Yes,Yes,Yes,No,4,5,4,2,3,1,10,9
+0ee9d51ead11,,Male,18,Urban area,Higher education,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,3,2,4,1,4,2,4,19
+7176ceb2a5b7,,Male,18,Rural area,5th to 9th grade,Under 2 hours,0,No,No,No,Yes,Yes,Yes,Yes,4,4,3,1,3,5,0,0
+adbcae2139b1,,Male,17,Urban area,5th to 9th grade,2 to 5 hours,0,No,No,No,Yes,Yes,Yes,No,4,4,3,1,1,3,4,16
+f77ac5cb313c,,Male,19,Rural area,Primary (up to 4th grade),Under 2 hours,1,No,No,No,No,Yes,No,No,4,3,2,1,3,5,0,0
+e28ce0146e19,,Male,18,Rural area,Higher education,Under 2 hours,1,No,No,Yes,No,Yes,No,No,5,4,3,4,3,3,0,0
+2749089a2100,,Female,18,Rural area,5th to 9th grade,5 to 10 hours,0,No,No,No,No,Yes,No,No,5,3,3,1,3,4,0,15
+aa3ba2c9575c,,Female,17,Urban area,Higher education,2 to 5 hours,0,No,No,No,No,Yes,Yes,No,5,5,4,1,1,1,0,11
+0e9c3ea302c6,,Female,18,Rural area,Higher education,Under 2 hours,0,No,Yes,No,Yes,Yes,Yes,Yes,4,4,3,2,2,5,4,10
+bbd081d6f3e2,,Female,19,Rural area,5th to 9th grade,5 to 10 hours,1,No,No,No,Yes,Yes,Yes,No,5,4,2,1,2,5,4,10
+87273c3ab370,,Female,18,Urban area,Secondary,2 to 5 hours,0,No,Yes,No,No,Yes,Yes,No,4,3,4,1,1,1,4,16
+c8a3e04e80f0,,Female,18,Urban area,Primary (up to 4th grade),2 to 5 hours,0,No,No,No,Yes,Yes,No,No,1,1,1,1,1,5,6,9
+4b0f3034c912,,Male,17,Urban area,Secondary,Under 2 hours,0,No,No,No,No,Yes,Yes,No,2,4,5,3,4,2,6,10
+4e247150e749,,Male,18,Rural area,Secondary,Under 2 hours,0,No,No,No,No,Yes,Yes,No,4,4,1,3,4,5,4,11

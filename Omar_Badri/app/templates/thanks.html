@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Thank you · {{ form.title }}{% endblock %}
+{% block content %}
+<section class="card center">
+  <h1>Thank you!</h1>
+  <p>Your answers to <strong>{{ form.title }}</strong> were saved anonymously.</p>
+  <p class="muted">You can close this page.</p>
+</section>
+{% endblock %}

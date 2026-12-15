@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block title %}{{ form.title }}{% endblock %}
+{% block content %}
+<form class="fill" method="post" action="" novalidate>
+  <section class="card">
+    <h1>{{ form.title }}</h1>
+    {% if form.description %}<p class="description">{{ form.description }}</p>{% endif %}
+    <p class="muted small">Anonymous: no name, email or login is collected.{% if form.questions | selectattr('required') | list %} Questions marked <span class="req">*</span> are required.{% endif %}</p>
+    {% if errors %}
+    <p class="alert" role="alert">Please fix the {{ errors | length }} highlighted answer{{ 's' if errors | length > 1 }} below.</p>
+    {% endif %}
+  </section>
+
+  {% for q in form.questions %}
+  {% set val = values.get(q.id, []) %}
+  {% set err = errors.get(q.id) %}
+  <fieldset class="card question{% if err %} has-error{% endif %}" id="{{ q.id }}">
+    <legend>{{ loop.index }}. {{ q.text }}{% if q.required %} <span class="req" aria-label="required">*</span>{% endif %}</legend>
+
+    {% if q.type == 'text' %}
+      <textarea name="{{ q.id }}" rows="3" maxlength="2000" aria-label="{{ q.text }}">{{ val[0] if val else '' }}</textarea>
+
+    {% elif q.type == 'number' %}
+      <input type="text" inputmode="decimal" name="{{ q.id }}" value="{{ val[0] if val else '' }}" aria-label="{{ q.text }}" class="short">
+
+    {% elif q.type == 'scale' %}
+      <div class="scale">
+        {% if q.scale_min_label %}<span class="scale-end">{{ q.scale_min_label }}</span>{% endif %}
+        {% for n in range(q.scale_min, q.scale_max + 1) %}
+        <label class="scale-point">
+          <input type="radio" name="{{ q.id }}" value="{{ n }}" {% if val and val[0] == n|string %}checked{% endif %}>
+          <span>{{ n }}</span>
+        </label>
+        {% endfor %}
+        {% if q.scale_max_label %}<span class="scale-end">{{ q.scale_max_label }}</span>{% endif %}
+      </div>
+
+    {% elif q.type == 'single' %}
+      {% if q.options | length > 8 %}
+      <select name="{{ q.id }}" aria-label="{{ q.text }}">
+        <option value="">Choose…</option>
+        {% for opt in q.options %}
+        <option value="{{ opt }}" {% if val and val[0] == opt %}selected{% endif %}>{{ opt }}</option>
+        {% endfor %}
+      </select>
+      {% else %}
+      {% for opt in q.options %}
+      <label class="choice"><input type="radio" name="{{ q.id }}" value="{{ opt }}" {% if opt in val %}checked{% endif %}> {{ opt }}</label>
+      {% endfor %}
+      {% endif %}
+
+    {% elif q.type == 'multi' %}
+      <p class="muted small">Select all that apply.</p>
+      {% for opt in q.options %}
+      <label class="choice"><input type="checkbox" name="{{ q.id }}" value="{{ opt }}" {% if opt in val %}checked{% endif %}> {{ opt }}</label>
+      {% endfor %}
+    {% endif %}
+
+    {% if err %}<p class="field-error">{{ err }}</p>{% endif %}
+  </fieldset>
+  {% endfor %}
+
+  <div class="actions">
+    <button type="submit" class="button primary">Submit answers</button>
+  </div>
+</form>
+{% endblock %}

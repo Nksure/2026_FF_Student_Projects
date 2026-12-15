@@ -1,0 +1,21 @@
+question,type,method,n,p_value,effect,gap,p_adjusted,clearly_linked
+How many classes have you failed before?,single,One-way ANOVA,649,8.644516356431142e-30,0: 12.5 vs 3 or more: 8.1,4.44,1.7289032712862284e-28,True
+Do you want to go on to higher education?,single,Welch's t-test,649,2.3230538269425935e-14,Yes: 12.3 vs No: 8.8,3.48,4.646107653885188e-13,True
+Weekly study time,single,One-way ANOVA,649,5.705728458963125e-10,5 to 10 hours: 13.2 vs Under 2 hours: 10.8,2.38,1.141145691792625e-08,True
+Mother's education,single,One-way ANOVA,649,1.8856851949021333e-08,Higher education: 13.1 vs Primary (up to 4th grade): 10.8,2.27,3.7713703898042666e-07,True
+Alcohol consumption on school days,scale,Spearman rank correlation,649,8.431899905202901e-08,rho = -0.21,,1.6863799810405803e-06,True
+Alcohol consumption at weekends,scale,Spearman rank correlation,649,1.2005527057374415e-05,rho = -0.17,,0.0002401105411474883,True
+Number of school absences,number,Spearman rank correlation,649,4.9919385182026236e-05,rho = -0.16,,0.0009983877036405246,True
+Where do you live?,single,Welch's t-test,649,7.273853408915082e-05,Urban area: 12.3 vs Rural area: 11.1,1.18,0.0014547706817830163,True
+Do you have internet access at home?,single,Welch's t-test,649,0.00031532887739329796,Yes: 12.2 vs No: 11.0,1.15,0.006306577547865959,True
+Free time after school,scale,Spearman rank correlation,649,0.0010466566030403654,rho = -0.13,,0.02093313206080731,True
+Sex,single,Welch's t-test,649,0.0011245651360440678,Female: 12.3 vs Male: 11.4,0.85,0.022491302720881356,True
+Current health status,scale,Spearman rank correlation,649,0.00705158550620927,rho = -0.11,,0.1410317101241854,False
+Going out with friends,scale,Spearman rank correlation,649,0.007443395180141002,rho = -0.10,,0.14886790360282004,False
+Do you get extra educational support from school?,single,Welch's t-test,649,0.026753318027728592,No: 12.0 vs Yes: 11.3,0.7,0.5350663605545718,False
+Are you in a romantic relationship?,single,Welch's t-test,649,0.02742524893858477,No: 12.1 vs Yes: 11.5,0.61,0.5485049787716955,False
+Age,number,Spearman rank correlation,649,0.09159617449943053,rho = -0.07,,1.0,False
+Do you take extra paid classes in this subject?,single,Welch's t-test,649,0.12332666030596329,No: 12.0 vs Yes: 11.2,0.75,1.0,False
+Do you do extra-curricular activities?,single,Welch's t-test,649,0.1280439143255729,Yes: 12.1 vs No: 11.7,0.39,1.0,False
+Does your family help you with studying?,single,Welch's t-test,649,0.14929965323472852,Yes: 12.1 vs No: 11.7,0.39,1.0,False
+Quality of family relationships,scale,Spearman rank correlation,649,0.22439024479973885,rho = +0.05,,1.0,False

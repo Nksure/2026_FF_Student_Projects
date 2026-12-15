@@ -1,5 +1,13 @@
 .venv/
+venv/
 __pycache__/
+.pytest_cache/
 .ipynb_checkpoints/
 .DS_Store
 .env
+
+# Forms you create in the app hold real answers: keep them out of git.
+# Only the demo form (built from the public dataset) is committed.
+storage/forms/*
+!storage/forms/demo-student-performance/
+storage/forms/**/.lock

@@ -1,0 +1,21 @@
+question,p_value_all,clearly_linked_all,p_value_without_zero,clearly_linked_without_zero
+How many classes have you failed before?,8.644516356431142e-30,True,1.9771932205325096e-26,True
+Do you want to go on to higher education?,2.3230538269425935e-14,True,3.460764583639654e-22,True
+Weekly study time,5.705728458963125e-10,True,1.0894029320163985e-09,True
+Mother's education,1.8856851949021333e-08,True,1.718748003911995e-11,True
+Alcohol consumption on school days,8.431899905202901e-08,True,2.3485368719275232e-07,True
+Alcohol consumption at weekends,1.2005527057374415e-05,True,2.6716702243475274e-05,True
+Number of school absences,4.9919385182026236e-05,True,5.234921474040238e-08,True
+Where do you live?,7.273853408915082e-05,True,0.0017616695465889273,True
+Do you have internet access at home?,0.00031532887739329796,True,0.0009331619817601481,True
+Free time after school,0.0010466566030403654,True,0.0019096874571600181,True
+Sex,0.0011245651360440678,True,0.0009001302709686946,True
+Current health status,0.00705158550620927,False,0.00941423534987183,False
+Going out with friends,0.007443395180141002,False,0.0039604037160546335,False
+Do you get extra educational support from school?,0.026753318027728592,False,0.0015394658936098268,True
+Are you in a romantic relationship?,0.02742524893858477,False,0.13761611240949564,False
+Age,0.09159617449943053,False,0.44407896618165466,False
+Do you take extra paid classes in this subject?,0.12332666030596329,False,0.05690162545666622,False
+Do you do extra-curricular activities?,0.1280439143255729,False,0.03460396121192021,False
+Does your family help you with studying?,0.14929965323472852,False,0.928067810040135,False
+Quality of family relationships,0.22439024479973885,False,0.16727848683439414,False

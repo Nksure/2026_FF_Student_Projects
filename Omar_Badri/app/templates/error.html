@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Not found · Form &amp; Analyze{% endblock %}
+{% block content %}
+<section class="card center">
+  <h1>{% if status == 404 %}Link not found{% else %}Something went wrong{% endif %}</h1>
+  <p class="muted">{{ message }}</p>
+  <p><a class="button" href="/">Create a new form</a></p>
+</section>
+{% endblock %}

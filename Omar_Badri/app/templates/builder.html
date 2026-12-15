@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block title %}Create a form · Form &amp; Analyze{% endblock %}
+{% block topbar %}
+  {% if demo %}<a class="toplink" href="/r/{{ demo.results_token }}">See the demo dashboard</a>{% endif %}
+{% endblock %}
+{% block content %}
+<section class="card intro">
+  <h1>Create an anonymous form</h1>
+  <p class="muted">Add your questions, then you get two links: one to share with the people answering, and a private one with the live answers and analysis.</p>
+</section>
+
+<form id="builder" class="builder" novalidate>
+  <section class="card">
+    <label class="field">
+      <span>Form title</span>
+      <input id="title" type="text" maxlength="200" placeholder="e.g. Student study habits survey" required>
+    </label>
+    <label class="field">
+      <span>Description <span class="muted">(optional)</span></span>
+      <textarea id="description" rows="2" maxlength="2000" placeholder="Tell people what the form is about and how the answers are used."></textarea>
+    </label>
+  </section>
+
+  <div id="questions"></div>
+
+  <div class="add-row">
+    <button type="button" class="button" id="add-question">+ Add question</button>
+  </div>
+
+  <div id="builder-errors" class="alert" role="alert" hidden></div>
+
+  <div class="actions">
+    <button type="submit" class="button primary" id="create">Create form and get links</button>
+  </div>
+</form>
+
+<template id="question-template">
+  <section class="card qcard">
+    <div class="qcard-head">
+      <span class="qnum"></span>
+      <div class="qcard-tools">
+        <button type="button" class="icon-btn" data-act="up" aria-label="Move up">↑</button>
+        <button type="button" class="icon-btn" data-act="down" aria-label="Move down">↓</button>
+        <button type="button" class="icon-btn danger" data-act="remove" aria-label="Remove question">✕</button>
+      </div>
+    </div>
+    <label class="field">
+      <span>Question</span>
+      <input type="text" class="q-text" maxlength="300" placeholder="Type the question">
+    </label>
+    <div class="row">
+      <label class="field">
+        <span>Answer type</span>
+        <select class="q-type">
+          <option value="single">One choice</option>
+          <option value="multi">Several choices</option>
+          <option value="scale">Scale (e.g. 1 to 5)</option>
+          <option value="number">Number</option>
+          <option value="text">Free text</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" class="q-required"> Required</label>
+    </div>
+    <label class="field q-options-wrap">
+      <span>Options <span class="muted">(one per line)</span></span>
+      <textarea class="q-options" rows="4" placeholder="Option A&#10;Option B"></textarea>
+    </label>
+    <div class="row q-scale-wrap">
+      <label class="field small-field"><span>From</span><input type="number" class="q-min" value="1" min="0" max="9"></label>
+      <label class="field small-field"><span>To</span><input type="number" class="q-max" value="5" min="1" max="10"></label>
+      <label class="field"><span>Low end label</span><input type="text" class="q-min-label" maxlength="40" placeholder="e.g. Never"></label>
+      <label class="field"><span>High end label</span><input type="text" class="q-max-label" maxlength="40" placeholder="e.g. Always"></label>
+    </div>
+  </section>
+</template>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', path='builder.js') }}"></script>
+{% endblock %}
